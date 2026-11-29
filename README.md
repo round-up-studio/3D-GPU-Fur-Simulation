@@ -28,11 +28,13 @@ The four quick presets in the panel are also the four characters: Sakura Mochi (
 
 ## Fur demo
 
-`index.html` is the interactive demo: 64 volumetric shells and 60,000 instanced strands, GPGPU spring physics, and Marschner / Kajiya-Kay hair shading, across studio, nature and AR scenes. `grass.html` is a 100k-blade grass painter on the same techniques.
+`index.html` is the interactive demo: 64 volumetric shells and 60,000 instanced strands, GPGPU spring physics, and Marschner / Kajiya-Kay hair shading, across studio, nature and AR scenes. `grass.html` is a 100k-blade grass painter on the same techniques. Its Godot 4 port, grass for a whole world that follows the camera, is **[Godot Grass Blades](https://github.com/sector-blaster-devs/Godot-Grass-Blades)**.
 
 ## Godot port
 
 [`godot/`](godot/) holds `FurCoat.gd` and `fur_shell.gdshader`. They put this shell fur on **any rigged or static mesh** in Godot 4 (Compatibility renderer, so it works on WebGL and mobile). Fur direction follows the skeleton, fur is shorter on thin parts, eyes and noses stay bald, and it fades at a distance. They are used for the animals in [Sector](https://roundup.studio). See [`godot/README.md`](godot/README.md).
+
+The grass painter has its own Godot port, in a separate MIT repo: [Godot Grass Blades](https://github.com/sector-blaster-devs/Godot-Grass-Blades). It is the grass in Sector.
 
 ## Run locally
 
